@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="camera_captures"
+        path="camera/" />
+    <files-path
+        name="dokumentasi_images"
+        path="dokumentasi/" />
+    <files-path
+        name="collage_images"
+        path="collages/" />
+    <files-path
+        name="app_files"
+        path="." />
+    <cache-path
+        name="app_cache"
+        path="." />
+</paths>
+
